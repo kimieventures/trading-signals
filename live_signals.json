@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "bonus-unlock-20261124",
-   "pair": "USDCAD",
-   "dir": "LONG",
-   "sl_dist": 0.001754,
-   "tp_dist": 0.001754,
-   "ts": 1795509004,
-   "pub": 1795509004,
-   "lot": 0.01
-  },
-  {
    "id": "GBPUSD-1795513500",
    "pair": "GBPUSD",
    "dir": "LONG",
@@ -199,6 +189,16 @@
    "tp_dist": 0.001261,
    "ts": 1796053500,
    "pub": 1796055008,
+   "lot": 0.02
+  },
+  {
+   "id": "USDJPY-1796106600",
+   "pair": "USDJPY",
+   "dir": "LONG",
+   "sl_dist": 0.108086,
+   "tp_dist": 0.108086,
+   "ts": 1796106600,
+   "pub": 1796108436,
    "lot": 0.02
   }
  ]
