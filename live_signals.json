@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "EURUSD-1795517100",
-   "pair": "EURUSD",
-   "dir": "LONG",
-   "sl_dist": 0.001204,
-   "tp_dist": 0.001204,
-   "ts": 1795517100,
-   "pub": 1795518625,
-   "lot": 0.02
-  },
-  {
    "id": "GBPUSD-1795530600",
    "pair": "GBPUSD",
    "dir": "LONG",
@@ -199,6 +189,16 @@
    "tp_dist": 0.000759,
    "ts": 1796113800,
    "pub": 1796115622,
+   "lot": 0.02
+  },
+  {
+   "id": "GBPUSD-1796114700",
+   "pair": "GBPUSD",
+   "dir": "LONG",
+   "sl_dist": 0.000935,
+   "tp_dist": 0.000935,
+   "ts": 1796114700,
+   "pub": 1796116818,
    "lot": 0.02
   }
  ]
