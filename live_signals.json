@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "cap-test-2411",
-   "pair": "TESTCAP01",
-   "dir": "LONG",
-   "sl_dist": 0.001,
-   "tp_dist": 0.001,
-   "ts": 1795536424,
-   "pub": 1795536424,
-   "lot": 0.02
-  },
-  {
    "id": "GBPUSD-1795592700",
    "pair": "GBPUSD",
    "dir": "SHORT",
@@ -200,6 +190,16 @@
    "ts": 1796120413,
    "pub": 1796120415,
    "lot": 0.01
+  },
+  {
+   "id": "GBPUSD-1796131800",
+   "pair": "GBPUSD",
+   "dir": "SHORT",
+   "sl_dist": 0.00125,
+   "tp_dist": 0.00125,
+   "ts": 1796131800,
+   "pub": 1796133318,
+   "lot": 0.02
   }
  ]
 }
