@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "EURUSD-1796053500",
-   "pair": "EURUSD",
-   "dir": "SHORT",
-   "sl_dist": 0.001261,
-   "tp_dist": 0.001261,
-   "ts": 1796053500,
-   "pub": 1796055008,
-   "lot": 0.02
-  },
-  {
    "id": "USDJPY-1796106600",
    "pair": "USDJPY",
    "dir": "LONG",
@@ -200,6 +190,16 @@
    "ts": 1796210100,
    "pub": 1796211655,
    "lot": 0.02
+  },
+  {
+   "id": "XAUUSD-1796286592.2534456",
+   "pair": "XAUUSD",
+   "dir": "LONG",
+   "sl_dist": 8.222097,
+   "tp_dist": 8.222097,
+   "ts": 1796286592,
+   "pub": 1796286593,
+   "lot": 0.01
   }
  ]
 }
