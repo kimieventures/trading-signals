@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "EURUSD-1796133600",
-   "pair": "EURUSD",
-   "dir": "SHORT",
-   "sl_dist": 0.000962,
-   "tp_dist": 0.000962,
-   "ts": 1796133600,
-   "pub": 1796135122,
-   "lot": 0.02
-  },
-  {
    "id": "GBPUSD-1796137200",
    "pair": "GBPUSD",
    "dir": "SHORT",
@@ -200,6 +190,16 @@
    "ts": 1796391000,
    "pub": 1796392554,
    "lot": 0.02
+  },
+  {
+   "id": "USDJPY-1796392800",
+   "pair": "USDJPY",
+   "dir": "SHORT",
+   "sl_dist": 0.25408,
+   "tp_dist": 0.25408,
+   "ts": 1796392800,
+   "pub": 1796394648,
+   "lot": 0.01
   }
  ]
 }
