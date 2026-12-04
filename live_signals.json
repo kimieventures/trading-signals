@@ -2,16 +2,6 @@
  "enabled": false,
  "signals": [
   {
-   "id": "GBPUSD-1796114700",
-   "pair": "GBPUSD",
-   "dir": "LONG",
-   "sl_dist": 0.000935,
-   "tp_dist": 0.000935,
-   "ts": 1796114700,
-   "pub": 1796116818,
-   "lot": 0.02
-  },
-  {
    "id": "XAUUSD-1796120413.497792",
    "pair": "XAUUSD",
    "dir": "LONG",
@@ -199,6 +189,16 @@
    "tp_dist": 4.958251,
    "ts": 1796383552,
    "pub": 1796383554,
+   "lot": 0.01
+  },
+  {
+   "id": "XAUUSD-1796386846.0973837",
+   "pair": "XAUUSD",
+   "dir": "SHORT",
+   "sl_dist": 4.946349,
+   "tp_dist": 4.946349,
+   "ts": 1796386846,
+   "pub": 1796386848,
    "lot": 0.01
   }
  ]
