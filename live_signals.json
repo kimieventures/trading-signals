@@ -2,16 +2,6 @@
  "enabled": true,
  "signals": [
   {
-   "id": "USDJPY-1796139000",
-   "pair": "USDJPY",
-   "dir": "LONG",
-   "sl_dist": 0.175933,
-   "tp_dist": 0.175933,
-   "ts": 1796139000,
-   "pub": 1796141186,
-   "lot": 0.02
-  },
-  {
    "id": "USDJPY-1796141700",
    "pair": "USDJPY",
    "dir": "LONG",
@@ -199,6 +189,16 @@
    "tp_dist": 0.00096,
    "ts": 1796632200,
    "pub": 1796633704,
+   "lot": 0.02
+  },
+  {
+   "id": "USDJPY-1796632200",
+   "pair": "USDJPY",
+   "dir": "SHORT",
+   "sl_dist": 0.183546,
+   "tp_dist": 0.183546,
+   "ts": 1796632200,
+   "pub": 1796633708,
    "lot": 0.02
   }
  ]
