@@ -2,16 +2,6 @@
  "enabled": true,
  "signals": [
   {
-   "id": "XAUUSD-1796383552.5081553",
-   "pair": "XAUUSD",
-   "dir": "SHORT",
-   "sl_dist": 4.958251,
-   "tp_dist": 4.958251,
-   "ts": 1796383552,
-   "pub": 1796383554,
-   "lot": 0.01
-  },
-  {
    "id": "XAUUSD-1796386846.0973837",
    "pair": "XAUUSD",
    "dir": "SHORT",
@@ -199,6 +189,16 @@
    "tp_dist": 0.17015,
    "ts": 1796972400,
    "pub": 1796973918,
+   "lot": 0.02
+  },
+  {
+   "id": "EURUSD-1797000300",
+   "pair": "EURUSD",
+   "dir": "SHORT",
+   "sl_dist": 0.001401,
+   "tp_dist": 0.001401,
+   "ts": 1797000300,
+   "pub": 1797001817,
    "lot": 0.02
   }
  ]
